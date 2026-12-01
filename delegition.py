@@ -1,14 +1,20 @@
-class engine:
-    def start(self):
-        print("enegine started")
+class product:
+    def __init__(self,name):
+        self.name=name
 
-class car:
-    def __init__(self):
-        self.engine=engine()
+    def display(self):
+        print("name: ",self.name)
 
-    def start(self):
-        self.engine.start()
-        print("car started")
 
-c=car()
-c.start()
+class cart:
+    def __init__(self,pid,emp):
+        self.pid=pid
+        self.emp=emp
+
+    def display(self):
+        print("pid: ",self.pid)
+        self.emp.display()
+
+p=product("laptop")
+c=cart(1,p)
+c.display()
